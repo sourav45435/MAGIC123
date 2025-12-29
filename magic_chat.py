@@ -1,0 +1,1 @@
+print("MAGIC chat ready")

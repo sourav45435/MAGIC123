@@ -1,0 +1,22 @@
+MAGIC-Base-Submission/
+│
+├── README.md
+├── model/
+│   ├── checkpoints/
+│   └── model_card.md
+│
+├── benchmarks/
+│   ├── results.md
+│   ├── reference_comparisons.md
+│   └── transcripts/
+│
+├── training/
+│   ├── magic_trainer.py
+│   ├── train.sh
+│   └── config.yaml
+│
+├── data/
+│   ├── core_magic_dataset/
+│   └── additional_datasets.md
+│
+└── reproduce.md
